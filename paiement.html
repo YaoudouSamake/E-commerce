@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+    <script src="https://kit.fontawesome.com/3d2adeb5b2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="menu">
+            <img src="images/menu.png" class="menu_icons">
+            <ul>
+                <li><a href="#">Notre carte</a></li>
+                <li><a href="#">Le coin famille</a></li>
+                <li><a href="#">Recrutez-nous !</a></li>
+                <li><a href="#">Burger</a></li>
+            </ul>
+        </div>
+
+        <img src="images/KFC.png" class="logo">
+
+        <div class="header-end">
+            <i class="fa-solid fa-location-dot"></i>
+            <i class="fa-solid fa-crown"></i>
+            <div class="login">
+                <button><span>Se connecter</span></button>
+                <hr>
+                <p>Vous n'avez pas encore de compte ?</p>
+                <button><span>Rejoignez le King</span></button>
+            </div>
+
+            <button><span>Click & Collect</span><img src="images/click-collect.png"></button>
+        </div>
+    </header>
+
+    <main>
+        <h1>Page de paiement</h1>
+        <p>Merci pour votre commande !</p>
+        <p>Montant total : <span id="total">0.00 €</span></p>
+        <button id="confirmer-paiement">Confirmer le paiement</button>
+        <a href="index.html">← Retour à l'accueil</a>
+    </main>
+
+    <footer>
+        <div class="div1">
+            <p>Qui nous aime nous suive !</p>
+            <div class="icons_social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            <p>KFC dans votre poche</p>
+            <div>
+                <img src="images/app_store.png">
+                <img src="images/play_store.png">
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="div2">
+            <div>
+                <h3>Produit</h3>
+                <ul>
+                    <a href="#">Catalogue produit</a>
+                    <a href="#">Nos burgers</a>
+                    <a href="#">Nos menus</a>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Services connectés</h3>
+                <ul>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Youtube</a>
+                </ul>
+            </div>
+            <div>
+                <h3>Informations légales</h3>
+                <ul>
+                    <a href="#"> Nous sommes les meilleurs dans ce que nous faisons</a>
+                    <a href="#">Que se soit les burgers, les sandwich ,les tacos etc...</a>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="div3">
+            <p>Pour votre santé, mangez au moins cinq fruits et légumes par jour. www.mangerbouger.fr</p>
+            <p>&copy;2025 YAOUDOU</p>
+        </div>
+    </footer>
+
+    <!-- Navigation rapide -->
+    <nav>
+        <a href="detail-produit.html">Voir les détails du Produit</a>
+        <a href="paiement.html">Aller au paiement</a>
+        <a href="panier.html">Voir le panier</a>
+    </nav>
+
+    <script src="panier.js"></script>
+    <script>
+        // Vide le panier une fois le paiement confirmé (site vitrine, sans vraie transaction)
+        document.getElementById('confirmer-paiement').addEventListener('click', () => {
+            localStorage.removeItem('panier');
+            alert('Paiement confirmé ! Merci pour votre commande.');
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+
+</html>
